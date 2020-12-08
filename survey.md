@@ -45,5 +45,5 @@ response
 * example
 
 ```javascript
-{"code":200,"result":[{"id":4,"title":"test1","description":"tst2","publisher_id":2},{"id":5,"title":"refreshTest","description":"test","publisher_id":2},{"id":6,"title":"new test2","description":"this is description","publisher_id":2},{"id":7,"title":"new test2","description":"this is description","publisher_id":2},{"id":3,"title":"new test2","description":"test","publisher_id":2},{"id":8,"title":"test","description":"test2desy","publisher_id":2}]}
+{"code":200,"result":{"id":4,"title":"test1","description":"tst2","publisher_id":2}}
 ```
