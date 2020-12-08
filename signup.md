@@ -20,7 +20,7 @@ request
 
 * example
 
-  ```
+ ```
 {
   username:"testuser",
   password:"testuserpassword"
