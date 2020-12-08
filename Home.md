@@ -35,9 +35,9 @@ endpoint : /survey
 |---------|----------------------------------------------------|
 | [GET](./surveylist)     | list of the surveys a publisher has |
 | [GET(/:survey_id)](./surveydetail)     | detailed information of a survey|
-| [POST](./survey/create)    | create a survey|
-| [DELETE(/:survey_id)](./surveydelete)  | delete a survey |
-| [PUT(/:survey_id)](./surveyupdate) | update a survey|
+| [POST](./surveyCreate)    | create a survey|
+| [DELETE(/:survey_id)](./surveyDelete)  | delete a survey |
+| [PUT(/:survey_id)](./surveyUpdate) | update a survey|
 
 ### Question
 
