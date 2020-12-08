@@ -36,7 +36,7 @@ response
 | Response body parameters | data type | description |
 |--|--|--|
 | code| int | server response status code|
-| result | array | list of survey data |
+| result | object | survey data |
 | result.id | int | id of survey |
 | result.title| string | title of survey |
 | result.description| string | description of survey |
