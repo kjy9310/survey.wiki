@@ -33,11 +33,11 @@ endpoint : /survey
 
 | Method  | Description                                        |
 |---------|----------------------------------------------------|
-| [GET](./survey/list)     | list of the surveys a publisher has |
-| [GET(/:survey_id)](./survey/detail)     | detailed information of a survey|
+| [GET](./surveylist)     | list of the surveys a publisher has |
+| [GET(/:survey_id)](./surveydetail)     | detailed information of a survey|
 | [POST](./survey/create)    | create a survey|
-| [DELETE(/:survey_id)](./survey/delete)  | delete a survey |
-| [PUT(/:survey_id)](./survey/update) | update a survey|
+| [DELETE(/:survey_id)](./surveydelete)  | delete a survey |
+| [PUT(/:survey_id)](./surveyupdate) | update a survey|
 
 ### Question
 
@@ -45,10 +45,10 @@ endpoint : /question
 
 | Method  | Description                                        |
 |---------|----------------------------------------------------|
-| [GET](./question/list)     | list of the questions in a survey |
-| [POST](./question/create)    | create a question|
-| [DELETE(/:question_id)](./question/delete)  | delete a question|
-| [PUT(/:question_id)](./question/update) | update a question|
+| [GET](./questionList)     | list of the questions in a survey |
+| [POST](./questionCreate)    | create a question|
+| [DELETE(/:question_id)](./questionDelete)  | delete a question|
+| [PUT(/:question_id)](./questionUpdate) | update a question|
 
 ### Take_Survey
 
@@ -56,5 +56,5 @@ endpoint : /take_survey
 
 | Method  | Description                                        |
 |---------|----------------------------------------------------|
-| [GET(/:survey_id)](./take_survey/detail)     | a survey with questions |
-| [POST](./take_survey/create)    | create a survey result|
+| [GET(/:survey_id)](./take_surveyDetail)     | a survey with questions |
+| [POST](./take_surveyCreate)    | create a survey result|
